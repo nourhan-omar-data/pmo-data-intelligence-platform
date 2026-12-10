@@ -22,7 +22,7 @@ Nothing beyond those two descriptions is claimed here. The files do not show a f
 
 ## Team
 Tasneem El-Abd, Noha Ahmed, Nourhan Omar, Aya Sleem, Omima Mohamed.
-Supervisor Prof. Dr. Rania Elgohary, track head Dr. Ahmed Zakaria, instructor Mohamed El-Alfy (Next Company). Program: Digilians, Professional Data Analysts track.
+Team project for the Digilians Professional Data Analysts track (Egypt's Presidential National Initiative for Artificial Intelligence), defended June 2026.
 
 ## What is in this repository
 | Path | What it is |
