@@ -31,6 +31,7 @@ Team project for the Digilians Professional Data Analysts track (Egypt's Preside
 | `docs/PMO_Data_Intelligence_Platform_Redesign.pptx` | The 28-slide defence deck. |
 | `notebooks/01_pmo_data_cleaning.ipynb` | Python cleaning of the raw PMO dataset: merging the raw and clean tables, standardising dates, handling missing values and duplicates. |
 | `notebooks/02_pmo_risk_model.ipynb` | Risk model: predicting project risk level (High / Medium / Low) with Random Forest and Logistic Regression. |
+| `notebooks/03_data_cleaning_steps.ipynb` | Step-by-step cleaning walkthrough, written in Arabic: date-format unification on the raw workbook, `#REF!` and placeholder handling, then generalising the cleaning across every date column. |
 | `media/project-poster.jpg` | The one-page project poster with the pipeline and results summary. |
 | `media/project-demo.mp4` | Short demo of the project. |
 
